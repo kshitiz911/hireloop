@@ -14,7 +14,7 @@ const cols: { name: string; status: any; count: number; cards: CandCard[] }[] = 
     { name: "Aditya Joshi", meta: "1 yr · Bengaluru", pay: "₹5–7 LPA", mode: "Hybrid", note: "Viewed 3d ago", fit: 79 },
   ]},
   { name: "Screening", status: "Screening", count: 5, cards: [
-    { name: "Ananya Rao", meta: "1 yr · Chennai", pay: "₹6–8 LPA", mode: "Remote", note: "Assignment due 25 Nov", fit: 91 },
+    { name: "Harsh Rao", meta: "1 yr · Chennai", pay: "₹6–8 LPA", mode: "Remote", note: "Assignment due 25 Nov", fit: 91 },
     { name: "Meera Iyer", meta: "0–1 yrs · Chennai", pay: "₹25k/mo", mode: "Remote", note: "Call booked 23 Nov", fit: 83 },
   ]},
   { name: "Interview", status: "Interview", count: 2, cards: [

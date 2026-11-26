@@ -123,7 +123,7 @@ export default function Profile() {
         <aside className="space-y-4">
           <Card className="p-5 space-y-3">
             <h3 className="text-h3">Resumes</h3>
-            {[["Ananya_Rao_Resume.pdf", "Uploaded · used to fill your profile", "PDF"], ["Classic · LaTeX", "Generated from profile · 1 page", "PDF .tex"]].map(([n, m, t]) => (
+            {[["Harsh_Rao_Resume.pdf", "Uploaded · used to fill your profile", "PDF"], ["Classic · LaTeX", "Generated from profile · 1 page", "PDF .tex"]].map(([n, m, t]) => (
               <div key={n} className="bg-ink-50 rounded-md p-3 flex items-center gap-3">
                 <div className="flex-1">
                   <div className="text-small font-medium">{n}</div>
@@ -140,7 +140,7 @@ export default function Profile() {
               <h3 className="text-h3">Answer bank</h3>
               <span className="text-small text-ink-600">Used in 14 applies</span>
             </div>
-            {[["Notice period", "Immediately"], ["Expected stipend", "₹20–25k/mo · ₹6–8 LPA"], ["Portfolio link", "ananyarao.design"]].map(([q, a]) => (
+            {[["Notice period", "Immediately"], ["Expected stipend", "₹20–25k/mo · ₹6–8 LPA"], ["Portfolio link", "Harshrao.design"]].map(([q, a]) => (
               <div key={q}>
                 <div className="text-small text-ink-600">{q}</div>
                 <div className="text-small">{a}</div>

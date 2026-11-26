@@ -12,7 +12,7 @@ export default function Settings() {
         <h1 className="text-h1">Settings</h1>
 
         <Section title="Account" rows={[
-          { label: "Email", sub: "ananya@gmail.com", control: <Button size="sm" variant="ghost">Change</Button> },
+          { label: "Email", sub: "Harsh@gmail.com", control: <Button size="sm" variant="ghost">Change</Button> },
           { label: "Sign-in", sub: "Google · email code (no password)" },
           { label: "Phone", sub: "Optional, for interview reminders", control: <Button size="sm" variant="ghost">Add</Button> },
         ]} />

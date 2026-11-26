@@ -27,7 +27,7 @@ export default function Home() {
         <main className="space-y-6">
           <div>
             <h1 className="text-h1">
-              Good evening, <span className="text-brand-700">Ananya</span>
+              Good evening, <span className="text-brand-700">Harsh</span>
             </h1>
             <p className="text-body text-ink-600 mt-1">3 of your applications moved this week. Here's what needs you.</p>
             <div className="flex flex-wrap gap-2 mt-4">

@@ -157,7 +157,7 @@ function AnalyzerTab() {
       <aside className="space-y-4">
         <Card className="p-5 space-y-3">
           <div className="flex items-center justify-between"><h3 className="text-h3">Sources analysed</h3><span className="text-small text-ink-600">5 of 6</span></div>
-          {[["Resume", "Ananya_Rao_Resume.pdf", "Analysed"], ["Portfolio site", "ananyarao.design · 3 case studies", "Analysed"], ["Behance", "Public profile · 4 projects", "Analysed"], ["LinkedIn", "Profile PDF you uploaded", "Analysed"], ["Dribbble", "Not connected", "Add"], ["GitHub", "Skipped: not key for designers", "Skipped"]].map(([n, m, st]) => (
+          {[["Resume", "Harsh_Rao_Resume.pdf", "Analysed"], ["Portfolio site", "Harshrao.design · 3 case studies", "Analysed"], ["Behance", "Public profile · 4 projects", "Analysed"], ["LinkedIn", "Profile PDF you uploaded", "Analysed"], ["Dribbble", "Not connected", "Add"], ["GitHub", "Skipped: not key for designers", "Skipped"]].map(([n, m, st]) => (
             <div key={n} className="flex items-center gap-3 py-1 border-t border-ink-100 first:border-t-0 pt-2 first:pt-0">
               <div className="flex-1"><div className="text-body font-medium">{n}</div><div className="text-small text-ink-600">{m}</div></div>
               {st === "Add" ? <Button size="sm" variant="secondary">Add link</Button> : <span className={`text-small ${st === "Analysed" ? "text-success-700" : "text-ink-400"}`}>{st}</span>}

@@ -86,7 +86,7 @@ function Step1() {
       <div className="bg-ink-50 rounded-md p-3 flex items-center gap-3">
         <div className="w-10 h-10 rounded-full bg-ink-100 flex items-center justify-center text-small font-medium">AR</div>
         <div className="flex-1">
-          <div className="text-body font-medium">Ananya Rao</div>
+          <div className="text-body font-medium">Harsh Rao</div>
           <div className="text-small text-ink-600">Product Designer · 1 yr · Chennai</div>
         </div>
         <span className="text-small text-ink-600">Edit</span>
@@ -95,7 +95,7 @@ function Step1() {
       <div className="rounded-md border-[1.5px] border-ink-900 bg-ink-50 p-3 flex items-center gap-3">
         <span className="w-4 h-4 rounded-full bg-ink-900 ring-4 ring-white flex-shrink-0" style={{ boxShadow: "inset 0 0 0 2px #fff" }} />
         <div className="flex-1">
-          <div className="text-small font-medium">Ananya_Rao_Resume.pdf</div>
+          <div className="text-small font-medium">Harsh_Rao_Resume.pdf</div>
           <div className="text-small text-ink-600">Uploaded 12 Nov · 1 page</div>
         </div>
       </div>
@@ -107,7 +107,7 @@ function Step1() {
         </div>
       </div>
       <div className="text-small text-ink-600 pt-2">Contact</div>
-      <input defaultValue="ananya@gmail.com" className="w-full h-9 rounded-md border border-ink-200 px-3 text-body" />
+      <input defaultValue="Harsh@gmail.com" className="w-full h-9 rounded-md border border-ink-200 px-3 text-body" />
       <input defaultValue="+91 98xxxxxx21" className="w-full h-9 rounded-md border border-ink-200 px-3 text-body" />
       <p className="text-small text-ink-400">Prefilled from your profile. Recruiters see contact details only after you apply.</p>
     </>
@@ -118,7 +118,7 @@ function Step2() {
   const qs = [
     ["Notice period and expected stipend", "3 months · ₹20k/mo expected"],
     ["When can you start?", "Immediately"],
-    ["Portfolio link", "ananyarao.design"],
+    ["Portfolio link", "Harshrao.design"],
   ];
   return (
     <>
@@ -145,8 +145,8 @@ function Step3() {
   return (
     <>
       {[
-        { t: "Profile", rows: [["Name", "Ananya Rao · ananya@gmail.com"], ["Resume", "Ananya_Rao_Resume.pdf"]] },
-        { t: "Answers", rows: [["Notice period", "3 months · ₹20k/mo expected"], ["Start date", "Immediately"], ["Portfolio", "ananyarao.design"]] },
+        { t: "Profile", rows: [["Name", "Harsh Rao · Harsh@gmail.com"], ["Resume", "Harsh_Rao_Resume.pdf"]] },
+        { t: "Answers", rows: [["Notice period", "3 months · ₹20k/mo expected"], ["Start date", "Immediately"], ["Portfolio", "Harshrao.design"]] },
       ].map((s) => (
         <div key={s.t} className="bg-ink-50 rounded-md p-3 space-y-2">
           <div className="flex items-center justify-between">
@@ -185,7 +185,7 @@ function Done({ job }: { job: any }) {
       <div className="bg-ink-50 rounded-md p-3 space-y-2">
         {[
           ["Role", `${job.title} · ${job.company}`],
-          ["Sent with", "Ananya_Rao_Resume.pdf + 3 answers"],
+          ["Sent with", "Harsh_Rao_Resume.pdf + 3 answers"],
           ["Status", "Applied · just now"],
         ].map(([k, v]) => (
           <div key={k} className="flex items-center justify-between text-small">

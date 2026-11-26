@@ -45,7 +45,7 @@ export const applications: Application[] = [
 ];
 
 export const user = {
-  name: "Ananya Rao",
+  name: "Harsh Rao",
   initials: "AR",
   headline: "Product Designer · 1 yr · B2B SaaS, edtech",
   location: "Chennai",

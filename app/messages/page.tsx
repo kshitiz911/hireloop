@@ -55,7 +55,7 @@ export default function Messages() {
           </header>
           <div className="flex-1 overflow-y-auto px-6 py-5 space-y-4">
             <div className="text-center text-small text-ink-400">You applied · Mon 18 Nov · moved to Screening</div>
-            <Bubble mine={false} time="Priya · Tue 9:14">Hi Ananya, thanks for applying! Next step is a 45-minute assessment. Take it any time before 25 Nov.</Bubble>
+            <Bubble mine={false} time="Priya · Tue 9:14">Hi Harsh, thanks for applying! Next step is a 45-minute assessment. Take it any time before 25 Nov.</Bubble>
             <div className="flex">
               <div className="bg-white border border-ink-200 rounded-lg p-3 max-w-md space-y-2">
                 <div className="flex items-start gap-3">
@@ -91,7 +91,7 @@ export default function Messages() {
               <div className="space-y-1 flex flex-col items-end">
                 <div className="max-w-lg rounded-lg px-4 py-2.5 text-body bg-brand-700 text-white flex items-center gap-2">
                   <span className="text-[11px] bg-white/20 rounded px-1.5 py-0.5 font-medium">PDF</span>
-                  <span>Ananya_Portfolio.pdf · 2.4 MB</span>
+                  <span>Harsh_Portfolio.pdf · 2.4 MB</span>
                 </div>
                 <div className="text-small text-ink-400">11:20 · Seen</div>
               </div>
